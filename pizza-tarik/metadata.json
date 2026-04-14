@@ -1,0 +1,7 @@
+{
+  "name": "pizza tarik",
+  "description": "A high-end, designer-level restaurant landing page featuring modern Indonesian cuisine with a Framer-inspired aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
